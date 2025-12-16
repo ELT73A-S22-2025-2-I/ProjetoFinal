@@ -1,0 +1,1 @@
+float DividerVoltageToDegreesCelsius(float Pin1Voltage_mV, float readVoltage_mV);
